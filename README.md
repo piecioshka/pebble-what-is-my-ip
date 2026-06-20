@@ -19,3 +19,7 @@
 
 * https://developer.pebble.com/tutorials/pebble-js-tutorial/part1/
 * https://developer.pebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/
+
+## License
+
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
